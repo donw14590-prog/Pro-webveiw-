@@ -1,0 +1,10 @@
+PRO-WEBVIEW/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── app/
+│   ├── build.gradle
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       └── java/com/prosper/webview/MainActivity.java
+└── build.gradle
